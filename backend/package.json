@@ -1,0 +1,16 @@
+{
+  "name": "mebuddy-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Crypto Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.1.0"
+  }
+}
